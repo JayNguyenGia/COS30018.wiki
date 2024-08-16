@@ -5,11 +5,11 @@
 *Tasks B.1: [Week3-Report-Setup-Environment.docx](https://github.com/user-attachments/files/16633293/Week3-Report-Setup-Environment.docx)
 
 ## Step Guide
-###Install the following (best in a virtual env):
-###pip install numpy
+### Install the following (best in a virtual env):
+### pip install numpy
 ### pip install matplotlib
-###pip install pandas
-###pip install tensorflow (version below 2.15)
-###pip install scikit-learn
-###pip install pandas-datareader
-###pip install yfinance
+### pip install pandas
+### pip install tensorflow (version below 2.15)
+### pip install scikit-learn
+### pip install pandas-datareader
+### pip install yfinance
