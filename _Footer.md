@@ -2,7 +2,8 @@
 ### The Stock Price Prediction System is a project focused on developing a predictive model for stock prices using historical data. The project is an integral part of the Intelligent Systems course (COS30018) and aims to explore the capabilities of AI and machine learning (ML) in forecasting future stock prices. Given the increasing importance of financial technology (FinTech), this project serves as a practical test of whether AI can predict stock market movements based on historical data.
 
 ## Weekly Reports
-*Tasks B.1: [Week3ReportInteligentSystem.pdf](https://github.com/user-attachments/files/16633711/Week3ReportInteligentSystem.pdf).
+*Tasks B.1: [Week3ReportInteligentSystem.pdf](https://github.com/user-attachments/files/16633711/Week3ReportInteligentSystem.pdf)
+
 *Tasks B.2: [Week4_Intelligent.docx](https://github.com/user-attachments/files/16723684/Week4_Intelligent.docx)
 
 
