@@ -3,6 +3,7 @@
 
 ## Weekly Reports
 *Tasks B.1: [Week3ReportInteligentSystem.pdf](https://github.com/user-attachments/files/16633711/Week3ReportInteligentSystem.pdf)
+
 *Tasks B.2: [Week4_Intelligent.docx](https://github.com/user-attachments/files/16723684/Week4_Intelligent.docx)
 
 
