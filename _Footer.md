@@ -8,6 +8,10 @@
 *Tasks B.2:[Week4_Intelligent.docx](https://github.com/user-attachments/files/16725580/Week4_Intelligent.docx)
 
 
+*Task B.3: [Week5 Report.docx](https://github.com/user-attachments/files/16811056/Week5.Report.docx)
+
+
+
 ## Step Guide
 ### Install the following (best in a virtual env):
 ### pip install numpy
