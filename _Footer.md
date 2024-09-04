@@ -4,8 +4,8 @@
 ## Weekly Reports
 *Tasks B.1: [Week3-Report-Setup-Environment.docx](https://github.com/user-attachments/files/16724370/Week3-Report-Setup-Environment.docx)
 
-
 *Tasks B.2:[Week4_Intelligent.docx](https://github.com/user-attachments/files/16725580/Week4_Intelligent.docx)
+
 *Task B.3: [Week5 Report.docx](https://github.com/user-attachments/files/16811056/Week5.Report.docx)
 
 *Task B.4: 
