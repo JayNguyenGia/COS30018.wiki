@@ -12,6 +12,9 @@
 
 *Task B.5:[ReportWeek7.docx](https://github.com/user-attachments/files/17085665/ReportWeek7.docx)
 
+*Task B.6:[ReportTaskB6.docx](https://github.com/user-attachments/files/17179449/ReportTaskB6.docx)
+
+
 ## Step Guide
 ### Install the following (best in a virtual env):
 ### pip install numpy
