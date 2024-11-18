@@ -17,6 +17,9 @@
 *Task B.7:
 
 
+*Project Report: [Project Summary Report.pdf](https://github.com/user-attachments/files/17796541/Project.Summary.Report.pdf)
+
+
 ## Step Guide
 ### Install the following (best in a virtual env):
 ### pip install numpy
